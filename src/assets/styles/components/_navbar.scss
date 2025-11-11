@@ -1,0 +1,116 @@
+.navbar {
+  padding: 22px 96px;
+  width: 100%;
+  color: white;
+  font-family: "Montserrat", sans-serif;
+  background-color: #3853d8 !important;
+  z-index: 11;
+  position: absolute;
+  top: 0;
+  width: 100%;
+  .container-fluid {
+    gap: 100px; 
+    .navbar-nav {
+      gap: 26px;
+    }
+    .nav-link {
+      padding: 0;
+    }
+    a {
+      color: white;
+    }
+    .nav-info {
+      gap: 50px;
+    }
+    .nav-icon {
+      gap: 30px;
+    }
+  }
+  
+  
+}
+.nav-item {
+  gap: 7px;
+  align-self: center;
+  font-size: 14px;
+  line-height: 14px;
+  font-weight: 500;
+}
+.cart-count {
+  position: relative;
+  .count {
+    position: absolute;
+    right: -7px;
+    bottom: -10px;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: white;
+    align-content: center;
+    p {
+      color: #3853d8;
+      font-size: 10px;
+      font-weight: 700;
+    }
+  }
+}
+.navbar-toggler {
+  border: none;
+  background-color: white;
+  padding: 10px;
+}
+.collapse{
+  justify-content: end;
+}
+@media screen and (max-width: 1235px) {
+  .navbar .container-fluid {
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 1135px) {
+  .navbar .container-fluid .navbar-nav {
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 1044px) {
+  .navbar {
+    padding: 22px 58px;
+  }
+  .navbar .container-fluid .nav-info {
+    gap: 16px;
+  }
+}
+@media screen and (max-width: 991.9px) {
+  .navbar {
+    .navbar-collapse {
+      transition: none;
+      height: 0;
+      gap: 16px;
+      .navbar-nav {
+        margin: 0 auto;
+        gap: 54px;
+        .nav-item {
+          justify-content: center;
+          span {
+            display: none;
+          }
+        }
+      }
+      .nav-info {
+        flex-direction: column;
+        gap: 40px;
+      }
+    }
+    .collapse.show {
+      height: calc(100vh - 100px);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+  }
+  .navbar .container-fluid a{
+      font-size: 22px;
+    }
+}

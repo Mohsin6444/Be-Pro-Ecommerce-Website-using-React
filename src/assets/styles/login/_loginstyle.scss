@@ -1,0 +1,49 @@
+.login-form {
+  form {
+    padding: 40px;
+    width: 60%;
+    margin: 170px auto 100px auto;
+    background-color: #8c8c8c;
+    border-radius: 20px;
+    position: relative;
+    border: none;
+    outline: none;
+    animation: fadeSlideIn 1s ease-out forwards;
+
+    &::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 70%;
+      height: 110px;
+      border-bottom-right-radius: 200px;
+      background-color: white;
+    }
+    button {
+      &:hover {
+        background-color: red;
+        transition-duration: 1s;
+      }
+    }
+    h1 {
+      color: black;
+    }
+    input {
+      margin: 20px 0;
+      &::placeholder {
+        color: white;
+      }
+    }
+  }
+  @keyframes fadeSlideIn {
+    0% {
+      opacity: 0;
+      transform: translateY(100px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
